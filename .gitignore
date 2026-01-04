@@ -2,6 +2,7 @@ data/
 basket_env/
 dataset/
 runs/
+outputs/*.json
 
 *.pt
 *.log
