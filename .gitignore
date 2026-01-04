@@ -1,0 +1,9 @@
+data/
+basket_env/
+dataset/
+runs/
+
+*.pt
+*.log
+*.tmp
+*.mp4
